@@ -1,0 +1,25 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "Restaurant page made with CSS, HTML and JS with Webpack to bundle the files",
+  "homepage": "https://github.com/Dhanush-67/Restaurant-Page#readme",
+  "bugs": {
+    "url": "https://github.com/Dhanush-67/Restaurant-Page/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhanush-67/Restaurant-Page.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "html-webpack-plugin": "^5.6.7",
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
+  }
+}
