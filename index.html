@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurant Page</title>
+    <meta name="description" content="A simple restaurant landing page" />
+  <script defer src="main.js"></script></head>
+  <body>
+    <header>
+      <nav>
+        <button id="home-btn">Home</button>
+        <button id="menu-btn">Menu</button>
+        <button id="contact-btn">Contact</button>
+      </nav>
+    </header>
+
+    <div id="content"></div>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Restaurant Name</p>
+    </footer>
+
+    <script>
+      // set current year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
